@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T23:59:50Z",
+  "updated": "2026-12-18T01:19:41Z",
   "rates": {
-    "USD": 0.9317,
-    "GBP": 1.1916,
-    "CHF": 1.0746
+    "USD": 0.9312,
+    "GBP": 1.1915,
+    "CHF": 1.0751
   },
   "prices": {
     "SUSW.L": {
@@ -583,7 +583,7 @@
         "2026-12-17": 13.965
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:58:42Z"
+      "updated": "2026-12-18T01:18:32Z"
     },
     "EMSRI.PA": {
       "price": 66.52,
@@ -1165,7 +1165,7 @@
         "2026-12-17": 66.52
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:58:57Z"
+      "updated": "2026-12-18T01:18:47Z"
     },
     "ANTIN.PA": {
       "price": 7.28,
@@ -1748,7 +1748,7 @@
         "2026-12-17": 7.28
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:12Z"
+      "updated": "2026-12-18T01:19:03Z"
     },
     "PANX.PA": {
       "price": 75.9,
@@ -2331,7 +2331,7 @@
         "2026-12-17": 75.9
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:14Z"
+      "updated": "2026-12-18T01:19:04Z"
     },
     "CACC.PA": {
       "price": 41.255,
@@ -2914,7 +2914,7 @@
         "2026-12-17": 41.255
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:16Z"
+      "updated": "2026-12-18T01:19:06Z"
     },
     "C50U.PA": {
       "price": 190.7642,
@@ -3471,7 +3471,7 @@
         "2026-11-11": 190.7642
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-17T23:59:17Z"
+      "updated": "2026-12-18T01:19:08Z"
     },
     "PTPXE.PA": {
       "price": 39.0,
@@ -4054,12 +4054,12 @@
         "2026-12-17": 39.0
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:19Z"
+      "updated": "2026-12-18T01:19:09Z"
     },
     "BTC-EUR": {
-      "price": 41692.9219,
-      "quote_brut": 41692.92,
-      "ecart_quote_pct": -0.0,
+      "price": 42157.5781,
+      "quote_brut": 42157.58,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Bitcoin EUR",
       "history": {
@@ -4878,14 +4878,15 @@
         "2026-12-14": 42536.4922,
         "2026-12-15": 41111.4492,
         "2026-12-16": 41220.6914,
-        "2026-12-17": 41692.9219
+        "2026-12-17": 41692.9219,
+        "2026-12-18": 42157.5781
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:20Z"
+      "updated": "2026-12-18T01:19:11Z"
     },
     "ETH-EUR": {
-      "price": 1337.48,
-      "quote_brut": 1337.48,
+      "price": 1350.51,
+      "quote_brut": 1350.51,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Ethereum EUR",
@@ -5705,10 +5706,11 @@
         "2026-12-14": 1287.7651,
         "2026-12-15": 1282.1864,
         "2026-12-16": 1273.3384,
-        "2026-12-17": 1337.48
+        "2026-12-17": 1337.48,
+        "2026-12-18": 1350.51
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:22Z"
+      "updated": "2026-12-18T01:19:12Z"
     },
     "WSRI.PA": {
       "price": 117.88,
@@ -6291,12 +6293,12 @@
         "2026-12-16": 117.88
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:37Z"
+      "updated": "2026-12-18T01:19:28Z"
     },
     "0P0000VQ4Q.F": {
       "price": 124.6371,
-      "quote_brut": 124.349,
-      "ecart_quote_pct": -0.23,
+      "quote_brut": 124.637,
+      "ecart_quote_pct": -0.0,
       "currency": "EUR",
       "name": "Avenir Actions Monde I",
       "history": {
@@ -6849,12 +6851,12 @@
         "2026-12-16": 124.6371
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:39Z"
+      "updated": "2026-12-18T01:19:30Z"
     },
     "0P0000YSR9.F": {
       "price": 115.1,
-      "quote_brut": 115.27,
-      "ecart_quote_pct": 0.15,
+      "quote_brut": 115.1,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "BNP Paribas Glb HY Bd Cl Cap",
       "history": {
@@ -7390,7 +7392,7 @@
         "2026-12-16": 115.1
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:41Z"
+      "updated": "2026-12-18T01:19:31Z"
     },
     "YF90.MU": {
       "price": 172.171,
@@ -7464,12 +7466,12 @@
         "2026-12-21": 172.171
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-17T23:59:42Z"
+      "updated": "2026-12-18T01:19:33Z"
     },
     "0P0000V074.F": {
       "price": 166.69,
-      "quote_brut": 166.71,
-      "ecart_quote_pct": 0.01,
+      "quote_brut": 166.69,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "BlueBay Inv Grd Euro Aggt Bd R EUR",
       "history": {
@@ -8019,7 +8021,7 @@
         "2026-12-16": 166.69
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:44Z"
+      "updated": "2026-12-18T01:19:34Z"
     },
     "WYZ5.F": {
       "price": 39.263,
@@ -8093,12 +8095,12 @@
         "2026-12-21": 39.263
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-17T23:59:45Z"
+      "updated": "2026-12-18T01:19:36Z"
     },
     "0P0000YSWB.F": {
       "price": 896.2,
-      "quote_brut": 863.85,
-      "ecart_quote_pct": -3.61,
+      "quote_brut": 896.2,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "BNP Paribas US Growth Classic EUR R",
       "history": {
@@ -8641,12 +8643,12 @@
         "2026-12-16": 896.2
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:47Z"
+      "updated": "2026-12-18T01:19:38Z"
     },
     "0P0001CGQ0.F": {
       "price": 2.6573,
-      "quote_brut": 2.6601,
-      "ecart_quote_pct": 0.11,
+      "quote_brut": 2.6573,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Multipar Actions PME ETI ISR Classique",
       "history": {
@@ -9182,7 +9184,7 @@
         "2026-12-15": 2.6573
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-17T23:59:49Z"
+      "updated": "2026-12-18T01:19:39Z"
     }
   }
 }
