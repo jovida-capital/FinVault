@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T00:51:32Z",
+  "updated": "2026-12-23T02:04:04Z",
   "rates": {
-    "USD": 0.9341,
-    "GBP": 1.1947,
-    "CHF": 1.0806
+    "USD": 0.9349,
+    "GBP": 1.1952,
+    "CHF": 1.0802
   },
   "prices": {
     "SUSW.L": {
@@ -586,7 +586,7 @@
         "2026-12-22": 14.105
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:50:23Z"
+      "updated": "2026-12-23T02:02:50Z"
     },
     "EMSRI.PA": {
       "price": 65.61,
@@ -1171,7 +1171,7 @@
         "2026-12-22": 65.61
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:50:38Z"
+      "updated": "2026-12-23T02:03:06Z"
     },
     "ANTIN.PA": {
       "price": 7.31,
@@ -1757,7 +1757,7 @@
         "2026-12-22": 7.31
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:50:54Z"
+      "updated": "2026-12-23T02:03:23Z"
     },
     "PANX.PA": {
       "price": 76.36,
@@ -2343,7 +2343,7 @@
         "2026-12-22": 76.36
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:50:55Z"
+      "updated": "2026-12-23T02:03:25Z"
     },
     "CACC.PA": {
       "price": 42.23,
@@ -2929,7 +2929,7 @@
         "2026-12-22": 42.23
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:50:57Z"
+      "updated": "2026-12-23T02:03:26Z"
     },
     "C50U.PA": {
       "price": 190.7642,
@@ -3486,7 +3486,7 @@
         "2026-11-11": 190.7642
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-23T00:50:59Z"
+      "updated": "2026-12-23T02:03:28Z"
     },
     "PTPXE.PA": {
       "price": 39.63,
@@ -4072,12 +4072,12 @@
         "2026-12-22": 39.63
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:00Z"
+      "updated": "2026-12-23T02:03:30Z"
     },
     "BTC-EUR": {
-      "price": 44381.2812,
-      "quote_brut": 44381.28,
-      "ecart_quote_pct": -0.0,
+      "price": 44073.25,
+      "quote_brut": 44073.25,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Bitcoin EUR",
       "history": {
@@ -4902,15 +4902,15 @@
         "2026-12-20": 43450.6172,
         "2026-12-21": 42025.2969,
         "2026-12-22": 42715.9609,
-        "2026-12-23": 44381.2812
+        "2026-12-23": 44073.25
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:02Z"
+      "updated": "2026-12-23T02:03:32Z"
     },
     "ETH-EUR": {
-      "price": 1429.4301,
-      "quote_brut": 1429.43,
-      "ecart_quote_pct": -0.0,
+      "price": 1421.71,
+      "quote_brut": 1421.71,
+      "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Ethereum EUR",
       "history": {
@@ -5735,10 +5735,10 @@
         "2026-12-20": 1442.0618,
         "2026-12-21": 1387.9478,
         "2026-12-22": 1413.3,
-        "2026-12-23": 1429.4301
+        "2026-12-23": 1421.71
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:03Z"
+      "updated": "2026-12-23T02:03:34Z"
     },
     "WSRI.PA": {
       "price": 121.39,
@@ -6322,7 +6322,7 @@
         "2026-12-17": 121.39
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:19Z"
+      "updated": "2026-12-23T02:03:50Z"
     },
     "0P0000VQ4Q.F": {
       "price": 129.2893,
@@ -6881,7 +6881,7 @@
         "2026-12-21": 129.2893
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:20Z"
+      "updated": "2026-12-23T02:03:51Z"
     },
     "0P0000YSR9.F": {
       "price": 115.51,
@@ -7424,7 +7424,7 @@
         "2026-12-21": 115.51
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:22Z"
+      "updated": "2026-12-23T02:03:53Z"
     },
     "YF90.MU": {
       "price": 173.385,
@@ -7502,7 +7502,7 @@
         "2026-12-26": 173.385
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-23T00:51:24Z"
+      "updated": "2026-12-23T02:03:55Z"
     },
     "0P0000V074.F": {
       "price": 165.89,
@@ -8059,7 +8059,7 @@
         "2026-12-21": 165.89
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:25Z"
+      "updated": "2026-12-23T02:03:57Z"
     },
     "WYZ5.F": {
       "price": 40.033,
@@ -8137,7 +8137,7 @@
         "2026-12-26": 40.033
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-23T00:51:27Z"
+      "updated": "2026-12-23T02:03:59Z"
     },
     "0P0000YSWB.F": {
       "price": 949.85,
@@ -8687,7 +8687,7 @@
         "2026-12-18": 949.85
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:29Z"
+      "updated": "2026-12-23T02:04:00Z"
     },
     "0P0001CGQ0.F": {
       "price": 2.7243,
@@ -9230,7 +9230,7 @@
         "2026-12-18": 2.7243
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-23T00:51:30Z"
+      "updated": "2026-12-23T02:04:02Z"
     }
   }
 }
