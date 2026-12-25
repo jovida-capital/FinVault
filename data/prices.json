@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-24T02:21:12Z",
+  "updated": "2026-12-25T00:57:11Z",
   "rates": {
-    "USD": 0.935,
-    "GBP": 1.1945,
-    "CHF": 1.082
+    "USD": 0.934,
+    "GBP": 1.1946,
+    "CHF": 1.0828
   },
   "prices": {
     "SUSW.L": {
-      "price": 14.2,
-      "quote_brut": 14.2,
+      "price": 14.305,
+      "quote_brut": 14.305,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "iShares MSCI World SRI UCITS ETF EUR (Acc)",
@@ -584,14 +584,15 @@
         "2026-12-18": 14.23,
         "2026-12-21": 14.19,
         "2026-12-22": 14.105,
-        "2026-12-23": 14.2
+        "2026-12-23": 14.2,
+        "2026-12-24": 14.305
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:03Z"
+      "updated": "2026-12-25T00:55:59Z"
     },
     "EMSRI.PA": {
-      "price": 65.68,
-      "quote_brut": 65.68,
+      "price": 66.37,
+      "quote_brut": 66.37,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Amundi MSCI Emerging Markets SRI Climate Paris Aligned - UCITS ETF DR (C)",
@@ -1170,14 +1171,15 @@
         "2026-12-18": 66.7,
         "2026-12-21": 71.7642,
         "2026-12-22": 65.61,
-        "2026-12-23": 65.68
+        "2026-12-23": 65.68,
+        "2026-12-24": 66.37
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:18Z"
+      "updated": "2026-12-25T00:56:15Z"
     },
     "ANTIN.PA": {
-      "price": 7.35,
-      "quote_brut": 7.35,
+      "price": 7.36,
+      "quote_brut": 7.36,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Antin Infrastructure Partners S.A.",
@@ -1757,14 +1759,15 @@
         "2026-12-18": 7.31,
         "2026-12-21": 7.28,
         "2026-12-22": 7.31,
-        "2026-12-23": 7.35
+        "2026-12-23": 7.35,
+        "2026-12-24": 7.36
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:34Z"
+      "updated": "2026-12-25T00:56:31Z"
     },
     "PANX.PA": {
-      "price": 76.77,
-      "quote_brut": 76.77,
+      "price": 77.79,
+      "quote_brut": 77.79,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Amundi PEA US Tech Screened UCITS ETF - Acc",
@@ -2344,14 +2347,15 @@
         "2026-12-18": 77.17,
         "2026-12-21": 78.0132,
         "2026-12-22": 76.36,
-        "2026-12-23": 76.77
+        "2026-12-23": 76.77,
+        "2026-12-24": 77.79
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:35Z"
+      "updated": "2026-12-25T00:56:32Z"
     },
     "CACC.PA": {
-      "price": 42.675,
-      "quote_brut": 42.675,
+      "price": 42.605,
+      "quote_brut": 42.605,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Amundi CAC 40 UCITS ETF Acc",
@@ -2931,10 +2935,11 @@
         "2026-12-18": 41.665,
         "2026-12-21": 41.8502,
         "2026-12-22": 42.23,
-        "2026-12-23": 42.675
+        "2026-12-23": 42.675,
+        "2026-12-24": 42.605
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:37Z"
+      "updated": "2026-12-25T00:56:34Z"
     },
     "C50U.PA": {
       "price": 190.7642,
@@ -3491,11 +3496,11 @@
         "2026-11-11": 190.7642
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-24T02:20:39Z"
+      "updated": "2026-12-25T00:56:36Z"
     },
     "PTPXE.PA": {
-      "price": 39.7,
-      "quote_brut": 39.7,
+      "price": 39.755,
+      "quote_brut": 39.755,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Amundi PEA Japon (TOPIX) UCITS ETF EUR Acc",
@@ -4075,14 +4080,15 @@
         "2026-12-18": 39.465,
         "2026-12-21": 39.5313,
         "2026-12-22": 39.63,
-        "2026-12-23": 39.7
+        "2026-12-23": 39.7,
+        "2026-12-24": 39.755
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:40Z"
+      "updated": "2026-12-25T00:56:38Z"
     },
     "BTC-EUR": {
-      "price": 44132.1797,
-      "quote_brut": 44132.18,
+      "price": 46050.1094,
+      "quote_brut": 46050.11,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Bitcoin EUR",
@@ -4908,15 +4914,16 @@
         "2026-12-20": 43450.6172,
         "2026-12-21": 42025.2969,
         "2026-12-22": 44833.6406,
-        "2026-12-23": 44073.25,
-        "2026-12-24": 44132.1797
+        "2026-12-23": 44034.9023,
+        "2026-12-24": 44132.1797,
+        "2026-12-25": 46050.1094
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:42Z"
+      "updated": "2026-12-25T00:56:40Z"
     },
     "ETH-EUR": {
-      "price": 1433.3199,
-      "quote_brut": 1433.32,
+      "price": 1457.05,
+      "quote_brut": 1457.05,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Ethereum EUR",
@@ -5742,16 +5749,17 @@
         "2026-12-20": 1442.0618,
         "2026-12-21": 1387.9478,
         "2026-12-22": 1443.588,
-        "2026-12-23": 1421.71,
-        "2026-12-24": 1433.3199
+        "2026-12-23": 1427.9971,
+        "2026-12-24": 1433.3199,
+        "2026-12-25": 1457.05
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:43Z"
+      "updated": "2026-12-25T00:56:41Z"
     },
     "WSRI.PA": {
-      "price": 121.93,
+      "price": 122.82,
       "quote_brut": 96.507,
-      "ecart_quote_pct": -20.85,
+      "ecart_quote_pct": -21.42,
       "currency": "EUR",
       "name": "Amundi MSCI World SRI Climate Net Zero Ambition PAB UCITS ETF EUR Acc",
       "history": {
@@ -6329,14 +6337,15 @@
         "2026-12-16": 117.88,
         "2026-12-17": 121.39,
         "2026-12-21": 123.0032,
-        "2026-12-22": 121.93
+        "2026-12-22": 121.93,
+        "2026-12-23": 122.82
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:20:59Z"
+      "updated": "2026-12-25T00:56:57Z"
     },
     "0P0000VQ4Q.F": {
-      "price": 129.2144,
-      "quote_brut": 129.214,
+      "price": 130.3491,
+      "quote_brut": 130.349,
       "ecart_quote_pct": -0.0,
       "currency": "EUR",
       "name": "Avenir Actions Monde I",
@@ -6889,14 +6898,15 @@
         "2026-12-15": 124.3495,
         "2026-12-16": 124.6371,
         "2026-12-21": 129.2893,
-        "2026-12-22": 129.2144
+        "2026-12-22": 129.2144,
+        "2026-12-23": 130.3491
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:21:00Z"
+      "updated": "2026-12-25T00:56:59Z"
     },
     "0P0000YSR9.F": {
-      "price": 115.55,
-      "quote_brut": 115.55,
+      "price": 115.66,
+      "quote_brut": 115.66,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "BNP Paribas Glb HY Bd Cl Cap",
@@ -7433,10 +7443,11 @@
         "2026-12-16": 115.1,
         "2026-12-17": 115.25,
         "2026-12-21": 115.51,
-        "2026-12-22": 115.55
+        "2026-12-22": 115.55,
+        "2026-12-23": 115.66
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:21:02Z"
+      "updated": "2026-12-25T00:57:01Z"
     },
     "YF90.MU": {
       "price": 173.385,
@@ -7516,7 +7527,7 @@
         "2026-12-27": 173.385
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-24T02:21:04Z"
+      "updated": "2026-12-25T00:57:03Z"
     },
     "0P0000V074.F": {
       "price": 165.64,
@@ -8074,7 +8085,7 @@
         "2026-12-22": 165.64
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:21:05Z"
+      "updated": "2026-12-25T00:57:04Z"
     },
     "WYZ5.F": {
       "price": 40.314,
@@ -8154,11 +8165,11 @@
         "2026-12-27": 40.314
       },
       "source_hist": "hebdomadaire recale",
-      "updated": "2026-12-24T02:21:07Z"
+      "updated": "2026-12-25T00:57:06Z"
     },
     "0P0000YSWB.F": {
-      "price": 934.44,
-      "quote_brut": 934.44,
+      "price": 948.59,
+      "quote_brut": 948.59,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "BNP Paribas US Growth Classic EUR R",
@@ -8702,14 +8713,15 @@
         "2026-12-16": 896.2,
         "2026-12-17": 935.88,
         "2026-12-18": 949.85,
-        "2026-12-22": 934.44
+        "2026-12-22": 934.44,
+        "2026-12-23": 948.59
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:21:08Z"
+      "updated": "2026-12-25T00:57:08Z"
     },
     "0P0001CGQ0.F": {
-      "price": 2.7243,
-      "quote_brut": 2.7243,
+      "price": 2.7425,
+      "quote_brut": 2.7425,
       "ecart_quote_pct": 0.0,
       "currency": "EUR",
       "name": "Multipar Actions PME ETI ISR Classique",
@@ -9245,10 +9257,11 @@
         "2026-12-14": 2.6601,
         "2026-12-15": 2.6573,
         "2026-12-16": 2.6417,
-        "2026-12-18": 2.7243
+        "2026-12-18": 2.7243,
+        "2026-12-22": 2.7425
       },
       "source_hist": "quotidien",
-      "updated": "2026-12-24T02:21:10Z"
+      "updated": "2026-12-25T00:57:09Z"
     }
   }
 }
